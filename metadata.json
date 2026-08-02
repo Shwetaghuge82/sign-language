@@ -1,0 +1,10 @@
+{
+  "name": "Hand Gesture to Text Translator",
+  "description": "Real-time hand gesture recognition and translation using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
